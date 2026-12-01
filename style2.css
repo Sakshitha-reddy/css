@@ -1,33 +1,19 @@
-#box{
-    background-color: blue;
-}
-.heading{
-    color:red;
-}
-button{
-    background-color: green;
-}
-p{
-    text-align: center;
-    text-decoration: red wavy underline;
-    font-weight: bold;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 20px;
-    line-height: 20px;
-    text-transform: uppercase;
-    /* search mdn website for more information about more property */
+div{
+    height:50px;
+    background-color:rgb(111, 245, 238);
+    width:500px;
+    /* border-width:2px;
+    border-style:dashed;
+    border-color:brown; */
+    border:2px dashed brown;
+    border-radius:10px;
 
 }
 h1{
+    height:70px;
+    width:400px;
+    background-color:aqua;
+    border-style:dotted;
+    border-color:blue;
     text-align:center;
-    text-transform: capitalize;
-}
-body{
-    font-family:'Times New Roman';
-}
-#outer{
-    font-size:25px;
-}
-#inner{
-    font-size:10px;
 }
