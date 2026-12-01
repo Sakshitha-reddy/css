@@ -18,21 +18,52 @@ h1{
     text-align:center;
 }  */
 
-div{
+/* div{
     height:100px;
     width:100px;
     border-style:solid;
     background-color:rgb(111, 245, 238);
     border-color: black;
     border-width:2px;
-    border-radius: 10px;
+    border-radius: 10px; */
     /* padding-left:20px; */
     /* padding:10px 20px 30px 40px; */
-    padding:25px;
+    /* padding:25px; */
     /* margin-top:50px;
     margin-left:50px;
     margin-right:50px;
     margin-bottom:50px; */
     /* margin:50px; */
-    margin:50px 100px 150px 200px;
-}
+    /* margin:50px 100px 150px 200px;
+} */
+ *{
+    padding:0;
+    margin:0;
+    color:white;
+ }
+ #navbar{
+    background-color:#0f1111;
+    height:60px;
+   
+    
+    padding:5px;
+    
+    border-width:2px;
+
+ }
+ button{
+    background-color:#f0ff04;
+ }
+ #logo{
+    color:#f0ff04;
+    font-size:25px;
+ }
+ a{
+    margin-right:100px ;
+ }
+ /* div{
+    height:100px;
+    width:100px;
+    background-color:green;
+    border-radius:50%;
+ } */
