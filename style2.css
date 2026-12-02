@@ -76,7 +76,7 @@ footer{
    height:100px;
    width:100%;
 } */
-.content-box{
+/* .content-box{
    height:100px;
    width:100px;
    border:2px solid black;
@@ -110,4 +110,19 @@ footer{
    background-color:black;
    color:white;
    text-align:center;
- }
+ } */
+  /* div{
+   height:100px;
+   width:100px;
+   background-color:aqua;
+   border:2px solid black;
+   display:inline-block;
+  } */
+   div{
+      height:100px;
+      width:100px;
+      background-image:url("cat.jfif");
+      background-size:cover;
+      position:fixed;
+      right:0px;
+   }
