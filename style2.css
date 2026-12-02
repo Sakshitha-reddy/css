@@ -36,11 +36,11 @@ h1{
     /* margin:50px; */
     /* margin:50px 100px 150px 200px;
 } */
- *{
-    padding:0;
-    margin:0;
-    color:white;
- }
+ /* *{ */
+    /* padding:0;
+    /* margin:0; */
+    /* color:white;
+ } 
  #navbar{
     background-color:#0f1111;
     height:60px;
@@ -60,10 +60,54 @@ h1{
  }
  a{
     margin-right:100px ;
- }
+ }  */
  /* div{
     height:100px;
     width:100px;
     background-color:green;
     border-radius:50%;
  } */
+/* #content{
+   height:100px;
+   width:100px;
+   
+}
+footer{
+   height:100px;
+   width:100%;
+} */
+.content-box{
+   height:100px;
+   width:100px;
+   border:2px solid black;
+}
+#content{
+   height:450px;
+}
+
+ #navbar{
+    background-color:#0f1111;
+    height:60px;
+   
+    
+    padding:5px;
+    
+    border-width:2px;
+
+ }
+ button{
+    background-color:#f0ff04;
+ }
+ #logo{
+    color:#f0ff04;
+    font-size:25px;
+ }
+ a{
+    margin-right:100px ;
+    color:white;
+ }  
+ footer{
+   background-color:black;
+   color:white;
+   text-align:center;
+ }
