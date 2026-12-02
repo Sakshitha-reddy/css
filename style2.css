@@ -118,11 +118,37 @@ footer{
    border:2px solid black;
    display:inline-block;
   } */
-   div{
+   /* div{
       height:100px;
       width:100px;
       background-image:url("cat.jfif");
       background-size:cover;
       position:fixed;
       right:0px;
-   }
+   } */
+    ul{
+      background-color:pink;
+      display:flex;
+      justify-content:space-evenly;
+    }
+    a{
+      text-decoration:none;
+      
+    }
+    li{
+      list-style-type:none;
+      display:inline;
+    }
+    .outer{
+      height:500px;
+      width:500px;
+      background-color:pink;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+    .inner{
+      height:100px;
+      width:100px;
+      background-color:blue;
+    }
